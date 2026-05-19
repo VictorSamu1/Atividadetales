@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Apresentacao/Apresentacao.csproj" />
+  <Project Path="ModeloIN/Modelo.csproj" Id="c1788536-aece-46c6-9dfd-ac8ddbc6b481" />
+  <Project Path="PersistenciaIN/Persistencia.csproj" Id="1c41e241-9b99-428b-aa34-d84a191071a7" />
+  <Project Path="PraticaInstituição/PraticaInstituição.csproj" />
+  <Project Path="Servico/Servico.csproj" Id="b34b4811-5667-440c-85b2-3522c248398d" />
+</Solution>
